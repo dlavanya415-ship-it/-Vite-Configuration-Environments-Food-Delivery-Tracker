@@ -1,0 +1,38 @@
+name: CI — Typecheck, Test & Multi-Env Build
+
+on:
+  push:
+    branches: ['**']
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Run Vitest edge-case and performance tests
+        run: npm test
+
+      - name: Build development target
+        run: npm run build:dev
+
+      - name: Build staging target
+        run: npm run build:staging
+
+      - name: Build production target
+        run: npm run build:prod

@@ -1,0 +1,6 @@
+{
+  "name": "RoutePulse — Food Delivery Tracker",
+  "description": "Multi-environment Vite food delivery tracker managing 35,000 seeded records with measured performance budgets, strict input validation, ErrorBoundary recovery, and automated edge-case tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

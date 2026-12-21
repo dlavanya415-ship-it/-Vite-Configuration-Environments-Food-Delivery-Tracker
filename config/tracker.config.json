@@ -1,0 +1,41 @@
+{
+  "appName": "RoutePulse Delivery Tracker",
+  "datasetSize": 35000,
+  "defaultPageSize": 25,
+  "maxPageSize": 100,
+  "allowedPageSizes": [10, 25, 50, 100],
+  "maxQueryLength": 80,
+  "assetInlineLimitBytes": 4096,
+  "chunkSizeWarningLimitKb": 600,
+  "seedValue": 20261221,
+  "cssCodeSplit": true,
+  "performanceBudgets": {
+    "seedMaxMs": 450,
+    "filterMaxMs": 80,
+    "sortMaxMs": 120,
+    "paginateMaxMs": 15,
+    "totalQueryMaxMs": 200
+  },
+  "targets": {
+    "development": "esnext",
+    "staging": "es2022",
+    "production": "es2020"
+  },
+  "environments": {
+    "development": {
+      "enableSourceMap": true,
+      "minify": false,
+      "enableDiagnostics": true
+    },
+    "staging": {
+      "enableSourceMap": true,
+      "minify": true,
+      "enableDiagnostics": true
+    },
+    "production": {
+      "enableSourceMap": false,
+      "minify": true,
+      "enableDiagnostics": true
+    }
+  }
+}
